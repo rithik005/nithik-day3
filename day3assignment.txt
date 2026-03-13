@@ -1,0 +1,65 @@
+                                       
+1.Learn what semantic tags are and why they are important for SEO & accessibility. Compare semantic vs non-semantic tags ?
+
+
+   ANSWER:
+                            Semantic tags are HTML elements that clearly describe the meaning and role of the content they contain. Instead of just controlling layout, they explain what the content actually is. 
+                  
+                     IMPORTANT FOR SEO& ACCESSIBILITY
+                                   
+  1. SEO (Search Engine Optimization)
+Search engines like Google use page structure to understand content.
+Semantic HTML helps search engines:
+Identify main content
+Understand headings hierarchy
+Recognize navigation vs content
+Index pages more accurately
+Example:
+<article> signals a self-contained content piece
+<nav> signals site navigation
+<main> indicates primary content
+This can improve:
+Content indexing
+Featured snippets
+Page ranking signals
+
+2. Accessibility
+Semantic tags help screen readers used by visually impaired users.
+Tools like JAWS Screen Reader and NVDA Screen Reader rely on semantic HTML to interpret a page.
+Benefits:
+Users can jump between sections
+Navigation landmarks are identified
+Content becomes easier to understand
+Example:
+A screen reader can say:
+“Navigation region… Main content… Article…”
+instead of reading everything line by line.
+
+
+         SEMATIC VS NON-SEMATIC TAGS
+                  
+
+
+ Semantic vs Non-Semantic Tags in HTML
+Feature
+Semantic Tags
+Non-Semantic Tags
+Definition
+Tags that clearly describe the meaning of the content inside them
+Tags that do not describe the content; they are mainly used for grouping or styling
+Purpose
+Provide structure and meaning to the webpage
+Used mainly for layout and design
+SEO Impact
+Helps search engines like Google understand the page content better
+Provides little or no information to search engines
+Accessibility
+Improves accessibility for screen readers such as NVDA Screen Reader
+Harder for assistive technologies to understand
+Code Readability
+Makes code clear and easy to understand
+Code structure may be unclear or confusing
+Examples
+<header>, <nav>, <article>, <section>, <aside>, <footer>
+
+
